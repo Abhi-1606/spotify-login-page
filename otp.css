@@ -1,0 +1,76 @@
+body{
+    font-size:14px;
+    text-decoration: none;
+    background-color: #121212 ;
+    color: rgb(230, 226, 226);
+    font-weight: bold;
+    font-family:  Arial, sans-serif;
+}
+
+.header{
+    margin: 50px 0 0 0; 
+}
+.header p{
+    text-align: center;
+    font-size:12.5px;
+}
+
+.otp input{
+    margin: 10px 0 0 400px ;
+    height: 48px;
+    width: 700px;
+    border: 2px solid rgb(128, 128, 128);
+    border-radius: 10px;
+    background-color: #121212;
+    font-size: 15px;
+    color: rgb(128, 128, 128);
+}
+
+.middle{
+    display: flex;
+}
+
+.middle .m1{
+    display: flex;
+}
+
+.middle .m1  a{
+    text-decoration: none;
+    font-size: 12px;
+    color: rgb(230, 226, 226);
+    margin: 100px 0 0 410px;
+}
+.middle .m1 a:hover{
+    text-decoration: white underline;
+    transition: 0.15s;
+    cursor: text;
+}
+
+.middle .m2{
+    display: flex;
+}
+
+.middle .m2 a button{
+    height: 50px;
+    width: 120px;
+    border-radius:50px ;
+    margin: 80px 0 0 500px;
+    font-weight: bold;
+    background-color: rgb(1, 61, 1);
+    border:2px solid black;
+}
+.middle .m2 a button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    background-color: #1ED760;
+    cursor: default;
+}
+
+
+
+.end p{
+    text-align: center;
+    
+}
+
+

@@ -1,0 +1,98 @@
+body{
+    background-color: #121212;
+    color: rgb(220, 220, 220);
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+header{
+    text-align: center;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 60px 0 0 0  ;
+}
+
+ select{
+    margin: 0 0 0 430px;
+    border: 2px solid gray;
+    height: 46px;
+    width: 150px;
+    border-radius: 5px;
+    color: rgb(220, 220, 220);
+    background-color: #121212 ;
+    font-weight: lighter;
+    font-size: 12px;
+}
+
+select:hover{
+    border: 2px solid rgb(220, 220, 220) ;
+    transition: 0.15s;
+}
+
+input{
+    margin: 0 0 0 20px;
+    border: 2px solid red;
+    height: 42px;
+    width: 500px;
+    border-radius: 5px;
+    color: white;
+    background-color: #121212 ;
+    font-weight: lighter;
+    font-size: 14px;
+}
+input:hover{
+    border: 2px solid rgb(202, 1, 1);
+    transition: 0.15s;
+}
+.check p{
+    text-align: center;
+    color: rgb(231, 99, 99);
+    margin: 10px 0 0 -70px;
+    font-weight: bold;
+    font-size: 10px;
+}
+
+.end{
+    margin: 10px 0 0 0;
+    display: flex;
+}
+.end input{
+    height: 16px;
+    border: 2px solid gray ;
+    border-radius: 3px;
+    margin: 20px 0 0 190px;
+    accent-color: #1ED760;
+}
+.end input{
+    background-color: black;
+}
+.end input:hover{
+    border: 2px solid #1ED760;
+    transition: 0.15s;
+}
+
+.end label{
+    font-size: 10px;
+   margin: 18px 0 0 -225px;
+   font-weight: bold;
+}
+.end button{
+    height: 50px;
+    width: 120px;
+    border-radius:50px ;
+    margin: 10px 0 0 465px;
+    font-weight: bold;
+    background-color:  #1ED760;
+    border:2px solid black;
+}
+.end button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+}
+.end a{
+    text-decoration: none;
+    color: black;
+}

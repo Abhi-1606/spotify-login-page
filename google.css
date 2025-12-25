@@ -1,0 +1,246 @@
+body{
+    background-color: #1f1f1f;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+a{
+    text-decoration: none;
+    color: #A8C7FA;
+    font-weight: bold;
+    font-size: 11px;
+    padding: 0 0 0 3px;
+}
+.main{
+   background-color: rgb(13, 13, 13);
+    height: 400px;
+    width: 900px;
+    border: 2px solid #1f1f1f;
+    border-radius: 30px;
+    margin: 180px 0 0 295px;
+}
+.main .header  img{
+       align-items: start;
+       margin: 5px 0 0 13px;
+}
+
+.main .header p{
+    text-align: center;
+    font-weight:bolder;
+    margin: -27px 0 0 -660px;
+    font-size: 12px;
+    color: rgb(210, 209, 209);
+}
+.main .header hr{
+    margin-top: 18px;
+}
+
+.middle{
+    margin-top: 75px;
+    display: flex;
+}
+.middle p{
+    font-size: 28px;
+    font-weight: 300;
+    margin:0 0 0  30px;
+}
+
+.middle .continue p{
+    display: flex;
+    margin: 50px 0 0 -235px;
+    font-size: 11px;
+}
+
+.side .acc1{
+    display: flex;
+    
+}
+.side .acc1 button{
+    background-color: rgb(13, 13, 13);
+    color: white;
+    border: none;
+    width: 470px;
+    height: 60px;
+    margin: 0 0 0 125px;
+}
+.side .acc1 button:hover{
+    background-color: rgb(24, 24, 24);
+    transition: 0.15s;
+    border-radius: 20px;
+}
+.side .acc1 button img{
+    margin: 5px 0 0 -400px;
+}
+.side .acc1 button .p1{
+    font-size: 13px;
+    color: white;
+    margin: -32px 0 0 -230px;
+    font-weight: bold;
+}
+.side .acc1 button .p2{
+    font-size: 10px;
+    color: rgb(185, 184, 184);
+    margin: 5px 0 0 -240px;
+    font-weight: 300;
+}
+.side hr{
+    width: 440px;
+    margin: 0 0 0 141px;
+    color: gray;
+}
+
+.side .acc2{
+    display: flex;
+    
+}
+.side .acc2 button{
+    background-color: rgb(13, 13, 13);
+    color: white;
+    border: none;
+    width: 470px;
+    height: 60px;
+    margin: 0 0 0 125px;
+}
+.side .acc2 button:hover{
+    background-color: rgb(24, 24, 24);
+    transition: 0.15s;
+    border-radius: 20px;
+}
+.side .acc2 button img{
+    margin: 5px 0 0 -400px;
+}
+.side .acc2 button .p3{
+    font-size: 13px;
+    color: white;
+    margin: -32px 0 0 -230px;
+    font-weight: bold;
+}
+.side .acc2 button .p4{
+    font-size: 10px;
+    color: rgb(185, 184, 184);
+    margin: 5px 0 0 -210px;
+    font-weight: 300;
+}
+.side .acc3{
+    display: flex;
+    
+}
+.side .acc3 button{
+    background-color: rgb(13, 13, 13);
+    color: white;
+    border: none;
+    width: 470px;
+    height: 50px;
+    margin: 0 0 0 125px;
+}
+.side .acc3 button:hover{
+    background-color: rgb(24, 24, 24);
+    transition: 0.15s;
+    border-radius: 20px;
+}
+.side .acc3 button img{
+    margin: 0px 0 0 -400px;
+}
+.side .acc3 button p{
+    font-size: 13px;
+    color: white;
+    margin: -20px 0 0 -210px;
+    font-weight: bold;
+}
+
+.side .last p{
+    font-size: 10px;
+    margin: 40px 0 0 142px;
+}
+.side .last p a{
+    font-size: 10px;
+    font-weight: bold;
+    height: 2px;
+}
+.side .last p a:hover{
+    text-decoration: underline;
+    color: #A8C7FA;
+    transition: 0.15s;
+
+}
+
+main .a{
+    display: flex;
+    margin-top: 10px;  
+}
+
+main .a .a1 button {
+    height: 30px;
+    width: 50px;
+    margin: 0 0 0 515px;
+    color: rgb(210, 209, 209);
+    background-color:  #1f1f1f;
+    border: none;
+    font-weight: bold;
+}
+main .a .a1 button:hover{
+    border: 1px solid  rgb(60, 60, 60);
+    transition: 0.15s;
+    border-radius: 10px;
+    background-color:  rgb(60, 60, 60);
+}
+
+main .a .a2 button {
+    height: 30px;
+    width: 70px;
+    margin: 0 0 0 7px;
+    color: rgb(210, 209, 209);
+    background-color:  #1f1f1f;
+    border: none;
+    font-weight: bold;
+}
+main .a .a2 button:hover{
+    border: 1px solid  rgb(60, 60, 60);
+    transition: 0.15s;
+    border-radius: 10px;
+    background-color:  rgb(60, 60, 60);
+}
+
+main .a .a3 button {
+    height: 30px;
+    width: 50px;
+    margin: 0 0 0 7px;
+    color: rgb(210, 209, 209);
+    background-color:  #1f1f1f;
+    border: none;
+    font-weight: bold;
+}
+main .a .a3 button:hover{
+    border: 1px solid  rgb(60, 60, 60);
+    transition: 0.15s;
+    border-radius: 10px;
+    background-color:  rgb(60, 60, 60);
+}
+
+main .a select{
+    color: white;
+    background-color: #1f1f1f;
+    font-size: 12px;
+    border:none;
+    margin: 10px 0 0 300px;
+    width: 200px;
+    height: 30px;
+    font-weight: bold;  
+    
+}
+main .a select option{
+    font-size: 12px;
+}
+main .a select:hover{
+    border: 1px solid  rgb(60, 60, 60);
+    transition: 0.15s;
+    border-radius: 10px;
+    background-color:  rgb(60, 60, 60);
+    cursor: pointer;
+}
+

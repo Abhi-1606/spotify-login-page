@@ -1,0 +1,148 @@
+body{
+    font-size: 16px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    background-color: rgb(255, 255, 255);
+    color: black;
+}
+
+a{
+    text-decoration: none;
+    color: #0d6ac6;
+}
+a:hover{
+    text-decoration: underline;
+    transition: 0.15s;
+}
+p:hover{
+     cursor: default;
+     transition: 0.15s;
+}
+hr{
+    width: 1040px;
+}
+
+.page{
+    margin: 15px 200px 0 200px;
+    border: none;
+    height: 650px;
+}
+.page .head{
+    display: flex;
+}
+.page img{
+    margin: 3px 0 0 10px;
+}
+.page .head .p1 {
+    font-size: 23px;
+    font-weight: 599;
+    margin: 55px 0 0 -20px;
+}
+.page .head .p2 {
+    font-size: 11px;
+    font-weight: lighter;
+     margin: 70px 0 0 855px;
+    color: grey;
+}
+
+.main img{
+    margin: 50px 475px 0 475px;
+}
+.main p{
+    text-align: center;
+    font-weight: 500;
+    color: rgb(58, 58, 58);
+}
+.main input{
+    width: 420px;
+    height: 38px;
+    border-radius: 13px;
+    margin: 20px 0 0 320px;
+    font-size: 16px;
+    font-weight: 300;
+    border:1px solid rgb(163, 162, 162);
+}
+.main .middle p{
+    font-size: 12px;
+    color: rgb(96, 95, 95);
+}
+
+.last{
+    display: flex;
+}
+
+.last .b1 button{
+    height: 40px;
+    width: 200px;
+    background-color: #a4d1ff;
+    margin:15px 0 0 325px;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 15px;
+    border: none;
+}
+.last .b1 button:hover{
+    background-color: #2890f8;
+    transition: 0.15s;
+    cursor: pointer;
+}
+.b2 button{
+    height: 40px;
+    width: 200px;
+    background-color: black;
+    color: white;
+    margin:15px 0 0 20px;
+    font-size: 15px;
+    border-radius: 15px;
+    border: none;
+}
+.b2 button img{
+    margin: 0px 2px 0 -140px;
+}
+.b2 button img:hover{
+    cursor: pointer;
+    transition: 0.15s;
+}
+.b2 button p{
+    margin: -20px 0 0 20px;
+    color: white;
+}
+.b2 button p:hover{
+    cursor: pointer;
+    transition: 0.15s;
+}
+.b2 button:hover{
+    background-color: rgb(38, 38, 38);
+    transition: 0.15s;
+    cursor: pointer;
+}
+
+.p p{
+    font-size: 12px;
+    margin: 10px 0 0 220px;
+    color: rgb(81, 80, 80);
+}
+footer{
+    background-color: #F5F5F7;
+    height: 100px;
+    width:1478px;
+    margin: 98px 0 0 -210px;
+}
+footer  p{
+    font-size: 13px;
+    font-weight: 400;
+    color: grey;
+    text-align: center;
+    padding-top: 20px;    
+}
+footer a{
+     font-size: 13px;
+    font-weight: 400;
+    color: grey;
+    align-items: center;
+    margin: 10px 0 0 700px;
+}

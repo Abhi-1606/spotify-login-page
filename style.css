@@ -1,0 +1,230 @@
+body {
+    background-color: black;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    color: white;
+    text-decoration: none;
+}
+
+.logo img{
+     margin: 100px 0px 0px 700px;
+}
+ .logo p{
+    color: white;
+    font-size: 50px;
+    font-weight: bolder;
+     margin : 10px 0 0 0 ;
+    text-align: center;
+}
+
+.username label{
+    font-size: 10px;
+    font-weight: bold ;
+    margin: 0 0 0 555px;
+}
+.username input{
+    height: 40px;
+    width: 345px;
+    border-radius: 8px;
+    border: 2px solid gray;
+    background-color: black;
+    color: white;
+    margin: 0 0 0 550px;
+}
+.username input:hover{
+    border: 2px solid white;
+}
+.button button{
+    background-color: #1ED760;
+    border: none;
+    color:black;
+    font-size: 12px;
+    font-weight: bold;
+    margin: 20px 0 0 554px;
+    height: 50px;
+    width: 350px;
+    border-radius: 30px;
+}
+.button button:hover {
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+}
+
+.or p{
+    font-weight: bolder;
+    font-size: 13px;
+    text-align: center;
+    color: white;
+}
+
+.phone button{
+    display: flex;
+     font-size: 12px;
+    font-weight: bold;
+    margin: 20px 0 0 554px;
+    height: 50px;
+    width: 350px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    color: white;
+    background-color: black;
+}
+
+.phone a{
+    text-decoration: none;
+} 
+
+.p0{
+    display: flex;
+    margin: 15px 0px 0px 45px ;
+}
+
+.l0{
+    margin: 4px 0px 0px 20px ;
+    display: flex;
+}
+
+.phone button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+     border: 2px solid white;
+}
+.google button{
+    display: flex;
+     font-size: 12px;
+    font-weight: bold;
+    margin: 20px 0 0 554px;
+    height: 50px;
+    width: 350px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    color: white;
+    background-color: black;
+}
+
+.google a{
+    text-decoration: none;
+} 
+
+.p1{
+    display: flex;
+    margin: 15px 0px 0px 65px ;
+}
+
+.l1{
+    margin: 7px 0px 0px 20px ;
+    display: flex;
+}
+
+.google button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+     border: 2px solid white;
+}
+
+.facebook button{
+    display: flex;
+     font-size: 12px;
+    font-weight: bold;
+    margin: 20px 0 0 554px;
+    height: 50px;
+    width: 350px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    color: white;
+    background-color: black;
+}
+
+.facebook a{
+    text-decoration: none;
+} 
+
+.p2{
+    display: flex;
+    margin: 15px 0px 0px 60px ;
+    text-decoration: none;
+}
+
+.l2{
+    margin: 7px 0px 0px 20px ;
+    display: flex;
+}
+
+.facebook button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.apple button{
+    display: flex;
+     font-size: 12px;
+    font-weight: bold;
+    margin: 20px 0 0 554px;
+    height: 50px;
+    width: 350px;
+    border-radius: 30px;
+    border: 2px solid gray;
+    color: white;
+    background-color: black;
+}
+
+.apple a{
+    text-decoration: none;
+} 
+
+.p3{
+    display: flex;
+    margin: 15px 0px 0px 70px ;
+    text-decoration: none;
+}
+
+.l3{
+    margin: 4px 0px 0px 20px ;
+    display: flex;
+}
+
+.apple button:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer;
+     border: 2px solid white;
+}
+
+.acc p{
+    text-align: center;
+    font-size: 12px;
+    color: gray;
+}
+
+.acc a{
+    text-decoration: none;
+    font-size: 13px;
+    margin: 0px 0px 0px 700px;
+    color: white;
+}
+.acc a:hover{
+    transform: scale(1.05);
+    transition: 0.15s;
+    cursor: pointer
+}
+
+footer {
+    text-align: center;
+    font-size: 9px;
+    color: gray;
+}
+
+footer a{
+    color: gray;
+}
+
+footer a:hover{
+    color: green;
+}
+
+
